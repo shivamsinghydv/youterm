@@ -1,0 +1,43 @@
+# ytmp Configuration File
+# Copy to ~/.config/ytmp/config.toml
+
+# Path to Netscape-format cookies file (optional, used for private playlists and fallback auth)
+# cookies_file = "~/.config/ytmp/cookies.txt"
+
+# Path to the deno binary (required for yt-dlp stream fetching)
+deno_path = "/home/shivam/.deno/bin/deno"
+
+# Cache directory and max cache size (default 2 GB with LRU eviction)
+cache_dir = "~/.cache/ytmp"
+max_cache_size = "2GB"
+
+# Fallback mode: pipe yt-dlp -o - into mpv for tracks that fail to cache (seeking is disabled in fallback)
+fallback_mode = false
+
+# ── Visualizer ──────────────────────────────────────────────────────────────
+# type: spectrum | waveform | mirrored | columns
+#   spectrum  – frequency-domain bars with falling peak dots (default, ncmpcpp-style)
+#   waveform  – oscilloscope time-domain wave
+#   mirrored  – two symmetric spectrum wings from center outward
+#   columns   – solid filled columns (no sub-cell fractions)
+visualizer_type = "spectrum"
+
+# look: blocks | lines | ascii
+#   blocks – Unicode sub-cell block chars ▂▃▄▅▆▇█  (default, requires UTF-8 locale)
+#   lines  – box-drawing line characters │ ─ ▔
+#   ascii  – pure ASCII # : . - (safe for any terminal)
+visualizer_look = "blocks"
+
+# Optional: path to a named pipe (FIFO) of raw s16le 44100 Hz mono PCM.
+# Leave commented for automatic per-file decoding via ffmpeg.
+# visualizer_fifo = "/tmp/ytmp_audio.fifo"
+# ────────────────────────────────────────────────────────────────────────────
+
+# YouTube Playlists
+[[playlists]]
+name = "Lofi Hip Hop Radio"
+url = "https://www.youtube.com/playlist?list=PLofht4PTcKYnaH8w5zyJoiCTPBpXx7hCx"
+
+[[playlists]]
+name = "Synthwave / Retro Chill"
+url = "https://www.youtube.com/playlist?list=PLzcxunOM5WFI5S2_3r7wBydh5r_a-Jd1A"

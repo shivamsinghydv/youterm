@@ -1,0 +1,38 @@
+# Build directory
+build/
+bin/
+*.o
+*.a
+*.so
+
+# Sockets and pipes
+*.sock
+*.fifo
+
+# Cookies and sensitive auth tokens
+*cookie*
+cookies.txt
+*.cookies
+*.token
+
+# Cache directory and downloaded audio files
+cache/
+.cache/
+cache_index.json
+*.opus
+*.m4a
+*.webm
+*.mp3
+*.wav
+*.flac
+*.aac
+
+# Logs and runtime files
+*.log
+*.tmp
+
+# Editor directories
+.vscode/
+.idea/
+.clangd/
+compile_commands.json
